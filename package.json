@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "build": "tsc && chmod 755 dist/index.js",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "start:server": "node dist/server.js"
   },
   "keywords": [],
   "author": "",
@@ -17,7 +18,10 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "@hono/mcp": "^0.2.3",
+    "@hono/node-server": "^1.19.9",
     "@modelcontextprotocol/sdk": "^1.25.2",
+    "hono": "^4.11.4",
     "zod": "^4.3.5"
   }
 }
